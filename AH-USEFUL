@@ -1,14 +1,12 @@
-local githubLink = "https://raw.githubusercontent.com/JohnSpain-theSecond/laughing-robot/refs/heads/main/AH-USEFUL?token=GHSAT0AAAAAAEDYONJCHJZ7PBZPCIKFYDUI2T55DMQ"
+local github = "https://raw.githubusercontent.com/JohnSpain-theSecond/laughing-robot/refs/heads/main/AH-USEFUL"
 
 local current = Instance.new("Model", workspace)
 local part = Instance.new("Part", current)
 
 for i = 1, 300 do
-    local newModel = Instance.new("Model", workspace)
+    local clone = Clone(current)
+    clone.Parent = current
+    current = clone
 
-    current.Parent = newModel
-    current = newModel
-
-    local code = HttpGet(githubLink)
-    loadstring(code)()
+    loadstring(Http.Get(github))()
 end
