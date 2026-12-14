@@ -1,0 +1,2061 @@
+These are the Adonis commands present in Admin House:
+
+:removeRLeg <player> <onlyHide?>
+[Moderators] Deletes or hides the target <player(s)>'s right leg. Supports R15.
+
+:tm <time> <message>
+[Moderators] Displays <message> (full-screen) for <time> seconds for all players.
+
+!redeem
+[Players] Teleports you to a separate game where you can change your rank in Administration Nation.
+
+:health <player> <number>
+[Moderators] Set the target player(s)'s health to <number>
+
+:camerasubject <Player> <index(1-30)>
+[Moderators] Changes the camera subject to an part index, There must be only 1 part with the same index to work.
+
+:damage <player> <number>
+[Moderators] Removes <number> HP from the target player(s)
+
+:terrainblock <centerX> <centerY> <centerZ> <sizeX> <sizeY> <sizeZ> <material> <playerPosAsCenter?>
+[Moderators] Fill a block-shaped reigon in the world with Terrain. (Size is limited in Public Servers.)
+
+:vote <player> <answer1,answer2,etc. (NO spaces)> <question>
+[Moderators] Lets you ask <question> to <player> with the given <answer1,answer2,etc.> choices (comma-separated; no spaces) and get the results once the vote's over (60 seconds) or everyone's voted.
+
+:deadlands <player> <mult>
+[Moderators] The edge of ROBLOX math; WARNING CAPES CAN CAUSE LAG
+
+:dialog <player> <speed[def:0.01]> <soundid> <volume> <pitch> <font> <bgcolor> <bordercolor> <textcolor> <text>
+[Moderators] Create an UNDERTALE-style dialog box above a player's head that can say anything you want.
+Credit to @v4mp13r2On1c for the dialog function.
+
+:smoothblur <blur size> <duration> <easingStyle> <easingDirection>
+[Moderators] Smoothly changes the blur
+
+:hidename <player>
+[Moderators] Removes the name/health bar from player(s)
+Can be used in conjuction with :healthbar and/or :bossbar
+
+:unindex <index>
+[Moderators] Removes the index from parts indexed with <index>; turns them into regular parts.
+
+:dex <player>
+[Admins] [VIP OWNER] [TRUSTED] Gives you DEX, an interface which acts like the Roblox Studio explorer, allowing you to perform advanced actions F3X can't do. Only TRUSTED VIP OWNERS can use and give DEX in their own VIP server.
+
+:setproperties <Index(1-100000)> <HasCollision?> <Anchored?> <MassLess?> <Material> <Shape> <Transparency> <Reflectance> <Color(r,g,b)> <Position(0,0,0)> <Size(0,0,0)> <Rotation(0,0,0)> <Surface>
+[Moderators] Sets the properties of an base index part, Extremely recommended to use this command instead of separate ones.
+
+Replace parameters you don't want to submit with "none."
+
+:changelog
+[Players] Shows you Adonis's changelog.
+
+:deletepart <index(1-100000)>
+[Moderators] Deletes all parts that are indexed with <index>
+
+:particle <player> <textureid> <startColor3> <endColor3>
+[Moderators] Put custom particle emitter on target
+
+:patrickswrath
+[Admins] Domain expansion: Patrick's wrath
+
+:rotatescreenimage <Player> <Index(1-100000)> <Rotation> <Interpolation(seconds)> <Easing Style> <Easing Direction>
+[Moderators] Smoothly rotates the image.
+
+:geographiclatitude <value>
+[Moderators] Adjusts the scene's geographic latitude, affecting the position of the sun and moon based on the time of day.
+
+:unchat <player>
+[Moderators] Removes the custom chat for <player>.
+
+:hasshadow <index(1-100000)> <true/false>
+[Moderators] Determines if parts indexed with <index> will cast shadows when :shadows is enabled.
+
+!getsong <channel(optional)>
+[Players] Tells you information about currently playing music.
+
+:unphase <player>
+[Moderators] UnPhases the target player(s)
+
+:maketool <player> <name> <iconId(decal)> <isDroppable?> <hasHandle?> <toolDescription>
+[Moderators] Allows you to create a generic Tool/Item with custom variables and insert it into the player(s)'s inventory. These tools will have NO scripts and are simply for builders or people who want custom items. (Note: Set DecalID to 0 for other properties.)
+
+:spin <player>
+[Moderators] Makes the target player(s) spin
+
+:noclip <player>
+[Moderators] NoClips the target player(s)
+
+:unchar <player>
+[Moderators] Put the target player(s)'s character appearence back to normal
+
+:poison <player>
+[Moderators] Slowly kills the target player(s)
+
+:skeleton <player>
+[Moderators] Turn the target player(s) into a skeleton
+
+:runc <name>
+[Moderators] Runs the saved command(s) named <name>.
+
+:smoothforceviewcam <player> <name> <interpolation> <easingStyle> <easingDirection> <rotPosition(x,y,z)>
+[Moderators] Smoothly forces <player>'s camera position to your saved camera corresponding to <name> with tweening parameters and optional rotation (use :makecam <name> to save a camera).
+
+:null <player>
+[Moderators] THIS COMMAND IS VERY SECRET, IF YOU RUN THIS IT WILL EXPLODE YOU AND EVERYONE ELSE, DONT RUN THE COMMAND OR ELSE THE SPECIFIED PLAYERS WILL TURN INTO nil nil nil nil nil
+
+:sp00ky <player>
+[Moderators] Sends shivers down ur spine
+
+:undizzy <player>
+[Moderators] Stops <player>'s camera from spinning if :dizzy was run on <player>.
+
+:jump <player>
+[Moderators] Forces the target player(s) to jump
+
+:indexbuild <index> <buildName(optional)>
+[Moderators] Indexes all parts in your loaded builds named <buildName> with <index> Leave <buildName> empty to apply to all.
+
+:clearwarnings <player>
+[Moderators] Clears any warnings on a player
+
+:removeLegs <player> <onlyHide?>
+[Moderators] Deletes or hides the target <player(s)>'s legs. Supports R15.
+
+:rainbowify <player>
+[Moderators] Make the target player(s)'s character flash random colors
+
+:bossbar <player> <ATK> <DEF> <HealthColor(r,g,b)> <BackgroundColor(r,g,b)> <BorderColor(r,g,b)> <HideHealth?> <StartingDisplayName>
+[Moderators] Create a bossbar at the top of everyone's screen, showing one player's stats, name, and health.
+This is a recreation of the bossbar from Undertale Test Place Reborn. Credits to that game.
+
+!autocomplete
+[Players] Toggles chat autocomplete for emoji.
+
+:neon <player> <(optional)color>
+[Moderators] Make the target neon
+
+:warn <player> <message>
+[Moderators] Warns players
+
+:jumpanim <player> <id>
+[Moderators] Gives <player>'s character the jump animation corresponding to <id>.
+
+:breakwelds <index(1-100000)>
+[Moderators] Same as :weldmodel, but breaks all welds instead.
+
+:apackage <player> <animBundleId/animBundleName>
+[Moderators] Gives <player> the animation package/bundle corresponding to <animbundleid>, if a number is provided. If a name (string) is provided, <player> will receive the first animation package/bundle found when <animbundlename> is searched in the Roblox catalog.
+
+:ungod <player>
+[Moderators] Resets <player>'s health and max health to the default 100.
+
+:startertools <player>
+[Moderators] Gives the target player(s) tools that are in the game's StarterPack
+
+:mpm <player> <message>
+[Moderators] Displays <message> (full-screen) to <player>.
+
+:setgrav <player> <number>
+[Moderators] Set the target player(s)'s gravity
+
+:ggrav <number or fix>
+[Moderators] Changes the global gravity of the world for all players and parts. Default is 196.2. (min: 0, max: 1000)
+
+:admins
+[Moderators] Shows you a list of the server's admins and whether or not they're perm admins.
+
+:chat <player>
+[Moderators] Opens up the custom chat for <player>.
+
+:ice <player>
+[Moderators] Freezes <player> in a block of ice.
+
+:unfreecam <player>
+[Moderators] UnFreecam
+
+:setcameralimit <player> <min> <max>
+[Moderators] Changes how far you can zoom out your camera. Resets on spawn or with :fixcam
+
+:parttouchexe <index(1-100000)> <triggerPartName> <inverted?> <event(started/ended)> <cooldown> <channel(1-100)> <command>
+[Moderators] Makes a part execute commands if a Part with a name starting with or exactly <triggerPartName> touches it. You can use the 'event' property to determine if the command runs when a player starts/stops touching. You can use the 'invert' properly to instead only run if the part doesn't match the triggerPartName.
+This component can be stacked to run commands on both started/ended events.
+This works differently than the Player Touch component. The started/ended events will only fire if it's the first/last part touching/leaving it.
+
+:nohealthregen <player>
+[Moderators] Removes Roblox health regen from player; lasts until respawn.
+
+:scriptlist
+[Moderators] Shows the scripts that can be inserted into parts using :insertscript.
+
+:abort <player> <command?>
+[Admins] Cancels the looped command named <command> for <player>. If no <command> is provided, it will cancel all the looped commands that <player> is running.
+
+:touchexe <index(1-100000)> <event(started/ended)> <cooldown> <channel(1-100)> <command>
+[Moderators] Makes a part execute commands when someone someone touches it. You can use the 'event' parameter to determine if the command runs when a player starts/stops touching.
+This component can be stacked to run commands on both started/ended events.
+
+:fplimbs <player>
+[Moderators] Allows your limbs to always be visible in first person for immersion purposes.
+
+:unskyboxback
+[Moderators] Removes any applied decal from the back of the skybox.
+
+:freeze <player>
+[Moderators] Freezes <player>.
+
+:rarm <player> <id>
+[Moderators] Gives <player>'s character the right arm corresponding to <id>.
+
+:smoothtime <time> <interpolation(seconds)> <easingstyle> <easingdirection>
+[Moderators] Works the same as :time, but the game's time will smoothly change using interpolation. (See !tweenhelp for help on easing style and direction.) (NOTE: This command has a maximum interpolation of 15 seconds.)
+
+:settarget <player>
+[Moderators] Clears your target lists and sets only one player as a target. (legacy command)
+
+:starterclear <player>
+[Moderators] Clears the target player(s) StarterGear, useful if there is spam
+
+:oambient <r,g,b>
+[Moderators] Changes the lighting's outdoor ambient to a color described by <r>, <b>, <b> - whole numbers ranging from 0 to 255.
+
+:lleg <player> <id>
+[Moderators] Gives <player>'s character the left leg corresponding to <id>.
+
+:blur <size>
+[Moderators] Applies a blur to the entire game world.
+
+:smoothfogcolor <r,g,b> <interpolation(seconds)> <easingStyle> <easingDirection>
+[Moderators] Works the same as :fogcolor, but the fog's color will smoothly change using interpolation. (See !tweenhelp for help on easing style and direction.) (NOTE: This command has a maximum interpolation of 15 seconds.)
+
+:partaudio <index(1-100000)> <audioId> <isLooped?> <pitch> <volume> <playOnRemove?> <audioTag(1-100)> <rollOffMin> <rollOffMax>
+[Moderators] Lets you place an audio in the target part(s); works the same as :charaudio. You can use :uncharaudio to remove audio.
+
+:exepartlogs <autoupdate>
+[Moderators] Displays the logs of when executor parts are used.
+
+!mega
+[Players] Teleport to the mega servers.
+
+!newserver
+[Players] Teleports you to a different Admin House server, if one is available.
+
+:invistool <player> <includeEffects?>
+[Moderators] Turns the tool the player is holding invisible. By default, effects will remain invisible, but you can optionally set effects to be invisible.
+NOTE: Making effects invisible sets their transparency to 1, so they won't be visible at all.
+
+:char <player> <ID or player>
+[Moderators] Changes the target player(s)'s character appearence to <ID/Name>. If argument 2 is a number it will auto assume it's an ID.
+
+:unlightingeffect <player>
+[Moderators] Remove admin made lighting effects from the target player's screen
+
+:rope <player1> <player2> <length> <restitution> <thickness> <isVisible?> <winchEnabled?> <BrickColor>
+[Moderators] Connects players using a rope constraint
+
+!settings
+[Players] Opens the user settings menu (settings save)
+
+:walkanim <player> <id>
+[Moderators] Gives <player>'s character the walk animation corresponding to <id>.
+
+:unpartaudio <index(1-100000)> <audioTag(1-100)>
+[Moderators] Removes audio made with :partaudio from the target part(s); You can specify an audio tag which is like indexing for the audio.
+
+:allowshiftlock <player> <true/false>
+[Moderators] Determines if the target player(s) are able to use shiftlock (PC only) Resets on spawn. May cause problems if using when equipping F3X.
+
+:setanimationR15 <player> <action> <animationid>
+[Moderators] Overwrite a default Roblox animation with a custom ID. This is for R15 players only.
+
+:unspin <player>
+[Moderators] Makes the target player(s) stop spinning
+
+:playerremoving <eventName> <setVariable'plrleft'ToPlayer?> <command>
+[Moderators] Makes <command> run every time a player leaves. You can stop events by running :clearevents
+
+:smoothcolorcorrection <Interpolation> <Easing Style> <Easing Direction> <brightness> <contrast> <saturation> <tintR> <tintG> <tintB>
+[Moderators] [WIP] Smoothly changes the Color Correction effect, which adjusts the color properties of the rendered world, such as saturation, tint, brightness, and contrast, allowing for fine-tuning of the visual mood and tone of the environment.
+
+:unlight <player>
+[Moderators] UnLights the target player(s)
+
+:smoothbrightness <number> <interpolation(seconds)> <easingStyle> <easingDirection>
+[Moderators] Works the same as :brightness, but the game's brightness will smoothly change using interpolation. (See !tweenhelp for help on easing style and direction.) (NOTE: This command has a maximum interpolation of 15 seconds.)
+
+:sh <message>
+[Moderators] Displays <message> similar to :h for all players, except that your username will not show. (acts as a temporary setmessage)
+
+:respawntime <number>
+[Admins] [VIP Owners] Set how much time (in seconds) until players respawn after death. No limits.
+
+:removeRArm <player> <onlyHide?>
+[Moderators] Deletes or hides the target <player(s)>'s right arm. Supports R15.
+
+:track <player>
+[Moderators] Shows you where the target player(s) is/are
+
+:faceimage <player> <decalId>
+[Moderators] Sets the target player(s) face to a decal id (instead of a face on the catalog)
+
+:zawarudo
+[Admins] Freezes everything except for the player running the command.
+
+:equiptool <player> <toolName>
+[Moderators] Forces player(s) to equip <toolName> if found.
+
+:modernmaterials <on/off>
+[Moderators] Determines if the new 2022 default material replacements are enabled. Will reset when running :fix
+
+:submitasset
+[Moderators] [Trusted] Opens a menu that allows you to publish assets (builds, cmds) to :assetlibrary so players can use!
+
+:unthermal <player>
+[Moderators] Removes the thermal effect from the target player's screen
+
+:delb <name>
+[Moderators] Deletes your saved build named <name>, if it exists.
+
+:unff <player>
+[Moderators] Removes all forcefields from <player>.
+
+:hat <player> <hatId/hatName>
+[Moderators] Gives <player>'s character the hat/accessory corresponding to <hatid>, if a number is provided. If a name (string) is provided, <player> will receive the first hat found when <hatname> is searched in the Roblox catalog.
+
+:flange <depth> <mix> <rate> <priority> <channel(1-10)>
+[Moderators] Applies the Flange filter to a song.
+Creates a sweeping or swooshing effect on a sound.
+
+depth(def: 0.45) | The intensity of the effect.
+mix(def: 0.85) | Percentage of the original sound that will be applied to the filter.
+rate(def: 5) | The frequency that the effect oscillates at.
+priority(def: 0) | Determines the order the effect will be applied in relation to other effects.
+
+:clearstats <player>
+[Moderators] Remove all stats from <player> from the leaderboard.
+
+:target <player>
+[Moderators] Adds <player> to your list of targets. You can run commands on all of your targets with the 'targets' playerfinder. (e.g :target Bob,Mary,Jane | :boom targets)
+
+:idleanim <player> <id>
+[Moderators] Gives <player>'s character the idle animation corresponding to <id>.
+
+:pitch <number> <channel(1-10)>
+[Moderators] Change the pitch of the currently playing song(s)
+
+:resetview <player>
+[Moderators] Resets <player>'s camera.
+
+!follow <username>
+[Players] Attempts to join the Admin House server that <username> is in, if they are in the game.
+
+:removeHead <player> <onlyHide?>
+[Moderators] Deletes or hides the target <player(s)>'s head.
+
+:rotatemodel <index(1-100000)> <postype(exact/relative)> <x,y,z>
+[Moderators] Rotates all models containing parts indexed with <index> to a orientation. The entire model will be rotated. You can also rotate models relative to their current rotation.
+
+:forceviewcam <player> <name>
+[Moderators] Sets <player>'s camera position to your saved camera corresponding to <name> (use :makecam <name> to save a camera).
+
+:musiclist
+[Moderators] Shows you the script's available music list
+
+:getping <player>
+[Moderators] Displays <player>'s ping (in milliseconds) as a hint (for you only).
+
+:unmute <player>
+[Moderators] Makes it so the target player(s) can talk again. No effect if on Trello mute list.
+
+:enabledropping <player>
+[Moderators] Makes all tools in the player's inventory droppable. This won't apply to new tools added.
+
+:skyboxleft <decalid>
+[Moderators] Changes the left of the skybox to the decal corresponding to <decalid>.
+
+:rleg <player> <id>
+[Moderators] Gives <player>'s character the right leg corresponding to <id>.
+
+:crash <player>
+[Admins] Crashes <player>.
+
+:indexall <index(1-100000)>
+[Admins] Applies <index> to every part in the world that does not already have an index. Useful if you want to run commands on everything. (VIP Servers Only as it is abusive.)
+
+:moonsize <number>
+[Moderators] Change the size of the Moon in the skybox (max 60, min 0)
+
+:chorus <depth> <mix> <rate> <priority> <channel(1-10)>
+[Moderators] Applies the Chorus filter to a song.
+Makes the audio more voluminous by simulating multiple voices playing the same part.
+
+depth(def: 0.15) | Controls how intense the effect is.
+mix(def: 0.5) | Percentage of the original sound that will be applied to the filter.
+rate(def: 0.5) | How frequently the pitch variation changes.
+priority(def: 0) | Determines the order the effect will be applied in relation to other effects.
+
+:daniel <player>
+[Moderators] :troll:
+
+:forcelockviewcam <player> <name> <rotPosition(x,y,z)>
+[Moderators] Forces <player>'s camera position to your saved camera corresponding to <name> and locks movement of the camera with specified rotations (use :makecam <name> to save a camera).
+
+:thaw <player>
+[Moderators] Reverts the effects of freeze/ice on <player>.
+
+:playeradded <eventName> <setVariable'plrjoin'ToPlayer?> <command>
+[Moderators] Makes <command> run every time a player joins. You can stop events by running :clearevents
+
+:tmpm <time> <player> <message>
+[Moderators] Displays <message> (full-screen) for <time> seconds for <player>.
+
+:lock <player>
+[Moderators] Locks <player>'s character, thus preventing modifications using btools.
+
+:smoothviewcam <name> <interpolation> <easingStyle> <easingDirection> <rotPosition(x,y,z)>
+[Moderators] Smoothly sets your camera position to the saved camera corresponding to <name> with tweening parameters and optional rotation.
+
+:animweight <player> <weight> <fadeTime(optional)>
+[Moderators] Adjust the weight of a playing Animation on the target player(s). The weight determines how much the animation influences the player's character. An optional fadeTime parameter can be specified for how long it takes for the weight to change to the new value.
+
+:unskyboxfront
+[Moderators] Removes any applied decal from the front of the skybox.
+
+:shakecamera <player> <magnitude> <roughness> <fadeInDuration> <fadeOutDuration>
+[Moderators] Shakes the player's screen (Aliases :shakescreen)
+
+:editphysicalproperties <index(1-100000)> <density> <friction> <elasticity> <frictionweight> <elasticityweight>
+[Moderators] Allows you to apply custom physical property overrides to parts. These allow you to override the physical properties of Materials for specific parts to whatever you want. These properties cannot be disabled once set.
+* You can see a documentation on the physical properties here: https://create.roblox.com/docs/reference/engine/classes/BasePart#CustomPhysicalProperties
+
+:unskyboxleft
+[Moderators] Removes any applied decal from the left of the skybox.
+
+:countdown <time>
+[Moderators] Displays a countdown of <time> seconds for all players (use :countdownpm for specific players).
+
+:textw <player> <message>
+[Moderators] Displays <message> as a resizeable text window for <player>. Useful for long messages.
+
+:removepackage <player>
+[Moderators] Removes the target player(s)'s Package
+
+:unteam <player>
+[Moderators] Takes the target player(s) off of a team and sets them to 'Neutral' 
+
+:terrainwedge <centerX> <centerY> <centerZ> <sizeX> <sizeY> <sizeZ> <material> <playerPosAsCenter?>
+[Moderators] Fill a wedge-shaped reigon in the world with Terrain. (Size is limited in Public Servers.)
+
+:view <player>
+[Moderators] Makes you view <player>'s character.
+
+:players
+[Moderators] Displays a list of all players, along with their pings (and character information if you hover over their names).
+
+:removeArms <player> <onlyHide?>
+[Moderators] Deletes or hides the target <player(s)>'s arms. Supports R15.
+
+:headlian <player>
+[Moderators] hot
+
+:clearevent <eventName>
+[Moderators] Clears your event with specified name
+
+:flatten <player> <number?>
+[Moderators] Flattens <player>'s character. The optional <number (default 0.1; max 50)> determines how flat the character should be.
+
+:climbanim <player> <id>
+[Moderators] Gives <player>'s character the climb animation corresponding to <id>.
+
+:showmap
+[Admins] Unhide the map
+
+:volume <number> <channel(1-10)>
+[Moderators] Change the volume of the currently playing song(s)
+
+:removeLArm <player> <onlyHide?>
+[Moderators] Deletes or hides the target <player(s)>'s left arm. Supports R15.
+
+:setcollision <index(1-100000)> <true/false>
+[Moderators] Sets collision to true (can interact) or false (intangible) for all parts indexed with <index>
+
+:setreflectance <index(1-100000)> <value> <interpolation(seconds)> <easingStyle> <easingDirection>
+[Moderators] Applies <value> reflectance to parts indexed with <index>
+Supports interpolation
+
+:setfps <player> <fps>
+[Admins] Sets <player>'s FPS to <fps (min 10)>.
+
+:unlockmap
+[Admins] Unlock the map, allowing it to be selected and modified with F3X. Note, that modifying or replacing the map may cause errors!
+
+:unrope <player>
+[Moderators] UnRope
+
+:vibrate <player> <intensity>
+[Moderators] Kinda like gd, but teleports the player to four points instead of two
+
+:removetool <player> <toolName>
+[Moderators] Removes the tools named <toolName> from player(s) if found.
+
+!error <message>
+[Players] Display an unfiltered Error to yourself for output purposes.
+
+:suntexture <decalId>
+[Moderators] Changes the appearance of the Sun in the skybox to any Decal. (Note: The texture can be obscured by SunRays and will also have a glowing effect. Use :sunrays off to remedy.)
+
+!info
+[Players] Displays information about Admin House/Adonis.
+
+:fogcolor <r,g,b>
+[Moderators] Changes the lighting's fog color to a color described by <r>, <b>, <b> - whole numbers ranging from 0 to 255.
+
+:sunrays <on/off>
+[Moderators] (Default is ON) Determines if sunrays are on or off [SUNRAYS ARE NOT VISIBLE TO MOBILE USERS]
+
+:afk <player>
+[Moderators] FFs, gods, names, freezes, and removes <player>'s tool until they jump.
+
+:skyboxup <decalid>
+[Moderators] Changes the top (up) of the skybox to the decal corresponding to <decalid>.
+
+:flynoclip <player> <speed?>
+[Moderators] Gives <player> the ability to fly and go through parts (noclip) with an optional speed (16 by default). Use :unfly to disable.
+
+:removestat <player> <stat>
+[Moderators] Removes the <player>'s <stat> from the leaderboard.
+
+:info <player> <groupid?>
+[Moderators] Shows you basic information about <player> (userid/accountage), as well as their role in the group corresponding to <groupid>, if specified.
+
+:smoothscalemodel <index(1-100000)> <scale> <interpolation> <easingStyle> <easingDirection>
+[Moderators] Scales the model that contains parts indexed with <index> smoothly; This command uses Roblox's official scaling function (the same one used in Roblox Studio) It can scale pretty much anything (including particle effects, sound rolloff, and even humanoid properties)
+
+:indextouchexe <index(1-100000)> <allowedIndex(1-100000)> <inverted?> <event(started/ended)> <cooldown> <channel(1-100)> <command>
+[Moderators] The same as parttouchexe, but uses Index instead.
+
+:swimanim <player> <id>
+[Moderators] Gives <player>'s character the swim animation corresponding to <id>.
+
+:regenkit
+[Admins] Forces the Build Kit to regen as if the reset button was pressed.
+
+:trustlist
+[Players] Shows a list of all trusted users and staff members.
+
+:cmds2
+[Players] [Trusted] Shows you a list of commands only trusted users can execute.
+
+:unTremolo <channel(1-10)>
+[Moderators] Removes Tremolo from a song.
+
+:skyboxback <decalid>
+[Moderators] Changes the back of the skybox to the decal corresponding to <decalid>.
+
+:clouds <on/off>
+[Moderators] Determines if volumetric clouds are on or off
+
+:clear
+[Moderators] Removes admin-made objects from the game (e.g. clones, hatpets, etc.).
+
+:mods
+[Moderators] Opens a panel where you can develop & save AHSL Mods. (Aliases: :mods,:mod,:ahsl,:mymods,:ahml,:makemod,:modbox)
+
+:tp <player> <location(player/waypoint/coordinates)>
+[Moderators] Teleports <player> to <location>, which can be another player, a waypoint (e.g. :tp me waypoint-NAME or :tp me wp-NAME), or specific coordinates (e.g. :tp me X,Y,Z - where X, Y, and Z are comma-separated numbers (no spaces)).
+
+!bigprint <message>
+[Players] Display a large unfiltered Message to yourself for output purposes.
+
+:chatnotifyc <player> <r,g,b> <message>
+[Moderators] Makes <message> appear as a chat message in <player>'s chat window with a color described by <r>, <g>, <b> - whole numbers ranging from 0 to 255. Ex: :chatnotifyc all 0 0 255 hello
+
+:superclear
+[Moderators] [Trusted] Force-unloads all builds and completely clears the workspace.
+WARNING: This will delete everything including audio and player characters. Use sparingly.
+
+:pm <player> <message>
+[Moderators] Sends <player> your private <message>.
+
+:unjail <player>
+[Moderators] UnJails the target player(s) and returns any tools that were taken from them while jailed
+
+:savec <name> <command>
+[Moderators] Saves <command> under <name> so that you can run them later using 'runc'. Batching will only work in the commandbox.
+
+:give <player> <tool>
+[Moderators] Gives you a custom gear from the Custom Gears list.
+
+:showtools <player>
+[Moderators] Displays a list of items currently in <player>'s backpack.
+
+:undisplayname <player>
+[Moderators] Put the target player(s)'s back to normal
+
+:relativetp <player> <x,y,z>
+[Moderators] Adds <x> <y> and <z> to the player's current position. Acts like :freefall, but in all 3 directions
+
+:sword <player>
+[Moderators] Gives the target player(s) a sword
+
+:adonisalerts
+[Players] URGENT ADONIS RELATED MESSAGES
+
+!abyssfx <state>
+[Players] Enable/disable the music and graphics in the abyss
+
+:cmdbar
+[Moderators] Similar to :cmdbox, but smaller, does not have load/save, and clears upon executing.
+
+!ping
+[Players] Displays your current ping in milliseconds.
+
+:newteam <name> <BrickColor>
+[Moderators] Make a new team with the specified name and color. You can set the team with :team. Players on the same team will not have friendly fire with gears.
+
+:bunnyhop <player>
+[Moderators] Makes the player jump, and jump... and jump. Just like the rabbit noobs you find in sf games ;)
+
+:insclear
+[Moderators] Removes inserted objects
+
+:antimesh <on/off>
+[Admins] Determines if server-side anti crash-mesh is enabled.
+
+:name <player> <name/hide>
+[Moderators] Name the target player(s) <name> or say hide to hide their character name
+
+:shutdown <message?>
+[Admins] Shuts the server down and displays an optional <message>, if provided.
+
+:fr0g <player>
+[Moderators] MLG fr0g
+
+:buildlogs <autoupdate>
+[Moderators] Displays the logs of when players load builds.
+
+:partclear
+[Moderators] [Trusted] Clears all parts placed in-game. If this isn't working, you can use superclear which is much more effective.
+
+:songpos <number> <channel(1-10)>
+[Moderators] Change the position of the currently playing song(s)
+
+:alandev <player>
+[Moderators] turns you into 🧍
+
+:gearlibrary
+[Moderators] Opens the Gear Library.
+
+:distortion <level> <priority> <channel(1-10)>
+[Moderators] Applies the Distortion filter to a song.
+Distorts audio, making it sound fuzzier and overdriven.
+
+level(def: 0.75) | The intensity of the effect.
+priority(def: 0) | Determines the order the effect will be applied in relation to other effects.
+
+:removeLLeg <player> <onlyHide?>
+[Moderators] Deletes or hides the target <player(s)>'s left leg. Supports R15.
+
+:ccover <number>
+[Moderators] Change Cover value of Volumetric Clouds
+
+:smoothpitch <number> <interpolation(seconds)> <easingStyle> <easingDirection> <channel(1-10)>
+[Moderators] Smoothly change the pitch of the currently playing song(s) to a target value via interpolation. (See !tweenhelp for help on easing style and direction.) (NOTE: This command has a maximum interpolation of 15 seconds.)
+
+:torsionspring <player1> <player2> <coils> <radius> <damping> <maxtorque> <stiffness> <isVisible?> <BrickColor>
+[Moderators] Connects players using a torsion spring constraint
+
+:sunsize <number>
+[Moderators] Change the size of the Sun in the skybox (max 60, min 0)
+
+:fire <player> <r,g,b>
+[Moderators] Sets <player> on fire, with an optional color described by <r>, <g>, <b> - whole numbers ranging from 0 to 255.
+
+:rank <player> <groupID>
+[Moderators] Shows you what rank the target player(s) are in the group specified by groupID
+
+:rteams <players> <teams>
+[Moderators] Randomize teams; :rteams or :rteams all or :rteams nonadmins team1,team2,etc
+
+:restorefps <player>
+[Moderators] Restores <player>'s FPS.
+
+:hpm <player> <message>
+[Moderators] Displays <message> as a hint (top of the screen) for <player>.
+
+:tell <player> <message>
+[Moderators] [WIP] Says the text you give it
+
+:cut <player>
+[Moderators] Make the target player(s) bleed
+
+:modlogs
+[Moderators] View the logs for AHSL code
+
+:scalemodel <index(1-100000)> <scale>
+[Moderators] Scales the model that contains parts indexed with <index>; This command uses Roblox's official scaling function (the same one used in Roblox Studio) It can scale pretty much anything (including particle effects, sound rolloff, and even humanoid properties)
+
+:smoothfov <player> <number> <interpolation(seconds)> <easingStyle> <easingDirection>
+[Moderators] Works the same as :fov, but the camera's FOV will smoothly change using interpolation. (See !tweenhelp for help on easing style and direction.) (NOTE: This command has a maximum interpolation of 15 seconds.)
+
+:cmdbox
+[Moderators] Opens a window where you can type commands and run, save, and load them.
+
+:stopanimate <player>
+[Moderators] Stops all animations that <player>'s character is playing.
+
+:unslippery <player>
+[Moderators] Get sum friction all up in yo step
+
+:surfacelight <index> <side> <angle> <range> <brightness> <shadows?> <color(r,g,b)>
+[Moderators] Creates a SurfaceLight in specified indexed parts
+
+:unglitch <player>
+[Moderators] UnGlitchs the target player(s)
+
+:unfire <player>
+[Moderators] Removes any fires in <player>'s character.
+
+:setanchored <index(1-100000)> <true/false>
+[Moderators] Anchors or UnAnchors all parts indexed with <index>
+
+:invisible <player>
+[Moderators] Makes the target player(s) invisible
+
+!tweenhelp
+[Players] Shows you a brief introduction to interpolation/tweening and a list of easing styles and directions.
+
+:loadmaterial <material> <partType>
+[Moderators] Insert a part with any Material, including ones out of range of F3X (such as the new custom materials)
+See !matlist for a list of all loadable materials.
+
+:smoothcdensity <number> <interpolation(seconds)> <easingStyle> <easingDirection>
+[Moderators] Works the same as :cdensity, but the clouds density will smoothly change using interpolation. (See !tweenhelp for help on easing style and direction.) (NOTE: This command has a maximum interpolation of 15 seconds.)
+
+:hyperclear
+[Admins] I am become death, destroyer of worlds.
+
+:countdownpm <player> <time>
+[Moderators] Displays a countdown of <time> seconds for <player>.
+
+:sm <message>
+[Moderators] Displays <message> similar to :m for all players, except instead of your name, "SYSTEM MESSAGE" appears.
+
+:head <player> <headId/headName>
+[Moderators] Gives <player>'s character the head corresponding to <headid>, if a number is provided. If a name (string) is provided, <player> will receive the first head found when <headname> is searched in the Roblox catalog.
+
+!notepad
+[Players] Opens a window for you to type notes into. These notes do not save.
+
+:showname <player>
+[Moderators] Reveal the name of player(s) if it was hidden.
+
+:unbunnyhop <player>
+[Moderators] Stops the forced hippity hoppening
+
+:bodyswap <player1> <player2>
+[Moderators] Swaps player1's and player2's bodies and tools
+
+:f3x <player>
+[Moderators] Gives <player> only the F3X building tools.
+
+:resetgravity
+[Moderators] Restores the global gravity of the world to the default. (196.2)
+
+:puke <player>
+[Moderators] Make the target player(s) puke
+
+:spawnc <name>
+[Moderators] Runs the saved command(s) named <name> without pausing the current script.
+
+:cape <player> <name/color> <material> <reflectance> <id>
+[Moderators] Gives the target player(s) the cape specified, do Settings.Prefixcapes to view a list of available capes 
+
+:smoke <player> <r,g,b>
+[Moderators] Gives <player> a smoke effect with an optional color described by <r>, <g>, <b> - whole numbers ranging from 0 to 255.
+
+:chatnotify <player> <message>
+[Moderators] Makes <message> appear as a chat message in <player>'s chat window. To change the chat color, use :chatnotifyc
+
+:resetlockmessage
+[Admins] Resets the message players see when they try joining when :slock is on to the default "The server is locked."
+
+:freecam <player>
+[Moderators] Makes it so the target player(s)'s cam can move around freely
+
+:ghostglitch <player> <intensity>
+[Moderators] The same as gd but less trippy, teleports the target player(s) back and forth in the same direction, making two ghost like images of the game
+
+:pnum
+[Moderators] Tells you how many players are in the server as a hint.
+
+:hcountdown <time>
+[Moderators] Displays a countdown of <time> seconds as a hint for all players. Use :aborthc to cancel all hint countdowns.
+
+:unPitchShift <channel(1-10)>
+[Moderators] Removes Pitch Shift from a song.
+
+:resetpads
+[Admins] Forces the Admin Pads to reset as if the reset button was pressed.
+
+:movescreenimage <Player> <Index(1-100000)> <x> <y> <Interpolation(seconds)> <Easing Style> <Easing Direction>
+[Moderators] Moves or tweens the image's position to the specified position.
+
+:unadmin <player>
+[Admins] Temporarily removes admin from the target player(s) until they rejoin. Will remove both regular and perm admin.
+
+!support
+[Players] Teleports you to the AH Staff Support Area. If you need any help use this command and open a ticket! The live chats save even after you leave, staff is probably not gonna attend you immediately, so it's recommended to go back in the Support Area a few hours later and check you have been answered.
+
+:smoothoambient <r,g,b> <interpolation(seconds)> <easingStyle> <easingDirection>
+[Moderators] Works the same as :oambient, but the outdoor ambient will smoothly change using interpolation. (See !tweenhelp for help on easing style and direction.) (NOTE: This command has a maximum interpolation of 15 seconds.)
+
+:waypoint <name>
+[Moderators] Makes a new waypoint/sets an existing one with the name <name> that points to your current character position that you can teleport to using :tp PLAYER waypoint-<name>.
+
+:modellibrary
+[Admins] Opens the Model Library, showing you a list of pre-created models (aka. Creator Templates) that you can insert and use.
+
+:bring <player>
+[Moderators] Teleport the target(s) to you
+
+:partlookat <index1> <index2/player> <duration(optional)>
+[Moderators] Makes the part(s) with index1 look at the specified player/indexed part
+
+:pointlight <index> <range> <brightness> <shadows?> <color(r,g,b)>
+[Moderators] Creates a PointLight in specified indexed parts
+
+:clone <player>
+[Moderators] Clones <player>'s character. Each player can have a max of 10 clones before some are automatically deleted.
+
+:bpfix
+[Moderators] Resets the baseplate (and all other SecureParts) velocity to 0 for fix
+
+:teleportpads <teleportid(1-1000000)> <oneWay?>
+[Moderators] Spawns in saveable teleport pads
+
+:toolsenabled <player> <true/false>
+[Moderators] Determines if the target player(s) are able to use tools/items. This will make the inventory invisible and prevent equipping/unequipping tools. This will not auto-unequip held tools. Resets on respawn.
+
+:bighead <player> <num>
+[Moderators] Makes <player>'s head bigger.
+
+:god <player>
+[Moderators] Sets <player>'s health and max health to infinity.
+
+:clearterrain
+[Moderators] Clears any terrain.
+
+:showlogs <player>
+[Moderators] Shows the target player(s) the command logs.
+
+:n <message>
+[Moderators] Displays <message> as a small message (centered on the screen) for all players.
+
+:removehats <player>
+[Moderators] Removes any hats worn by <player>.
+
+:vanillaf3x <player>
+[Admins] [VIP Owners] Gives <player> the vanilla (and newer) version of F3X, which has some extra features, better exporting, and the Explorer (but no build saving, build locking, and mobile-friendly features)
+This version is only available for VIP server owners as it could be abused in public servers.
+
+:cameras
+[Moderators] Displays your saved cameras. Hover over them to view their coordinates.
+
+:makecam <name>
+[Moderators] Makes a new camera/updates an existing camera with the name <name> that points to your current character position. Use :viewcam <name> to set your camera to this position.
+
+:viewcam <camera>
+[Moderators] Sets your camera position to the saved camera corresponding to <name> (use :makecam <name> to save a camera). Use :fixcam to reset your camera.
+
+:globalwind <x,y,z>
+[Moderators] Change the GlobalWind value, which affects dynamic clouds, terrain grass, and particle effects. Max 1000 for each vector, can also be negative.
+
+:unReverb <channel(1-10)>
+[Moderators] Removes Reverb from a song.
+
+:stun <player>
+[Moderators] Stuns the target player(s)
+
+:runanim <player> <id>
+[Moderators] Gives <player>'s character the run animation corresponding to <id>.
+
+:votekick <player> <reason>
+[Moderators] [Trusted] Initiates a votekick for <player> which displays to all players. If the votekick succeeds, the target player will be banned from the server.
+Abuse of this command could result in punishment.
+This command has a 300 second server cooldown.
+
+:setdecal <index> <side> <imageid> <transparency> <layer> <color:r,g,b>
+[Moderators] Adds/sets the decal of a specified side on an indexed part
+
+:punish <player>
+[Moderators] Removes <player>'s character.
+
+:enableparticles <index(1-100000)>
+[Moderators] Enables all Particles inside parts indexed with <index> that are disabled; This allows you to make the particle start emitting instead of loading already emmited. Applies to Fire, Smoke, Sparkles, ParticleEmitters, Beams, and BillboardGuis.
+
+:skyboxdown <decalid>
+[Moderators] Changes the bottom (down) of the skybox to the decal corresponding to <decalid>.
+
+:piano <player>
+[Moderators] Gives <player> a piano gui that can play sounds for others to hear.
+
+:emit <index> <numberofparticles>
+[Moderators] Emits a specific number of particles on any particle emitters in specified indexed part(s)
+
+:terrainball <centerX> <centerY> <centerZ> <radius> <material> <playerPosAsCenter?>
+[Moderators] Fill a sphere-shaped reigon in the world with Terrain. (Radius is limited in Public Servers.)
+
+:fview <player> <targetplayer>
+[Moderators] Forces <player> to view <targetplayer>'s character.
+
+:setlockmessage <message>
+[Admins] Sets the <message> players see when they try to join when :slock is on. Players will see "The server is locked | Message: <message>".
+
+:unfly <player>
+[Moderators] Removes <player>'s ability to fly.
+
+:face <player> <faceId/faceName>
+[Moderators] Gives <player>'s character the face corresponding to <faceid>, if a number is provided. If a name (string) is provided, <player> will receive the first face found when <facename> is searched in the Roblox catalog.
+
+:unskyboxdown
+[Moderators] Removes any applied decal from the bottom (down) of the skybox.
+
+:noface <player>
+[Moderators] Removes the face from the target player(s)
+
+:exetool <player> <toolName> <mouseIcons?> <cooldown> <command>
+[Moderators] Makes the tool(s) matching <toolName> execute commands when it is activated. Only one of this component can exist in a single tool!
+
+:exposure <value>
+[Moderators] Adjusts the brightness of the scene by compensating for lighting exposure.
+
+:gear <player> <gearId/gearName>
+[Moderators] Gives <player> the gear corresponding to <gearid>, if a number is provided. If a name (string) is provided, <player> will receive the first gear found when <gearname> is searched in the Roblox catalog.
+
+:capes
+[Moderators] Shows you the list of capes for the cape command
+
+:runmod <name>
+[Moderators] (Alias :runm) Runs a mod that you own with given name
+
+:fov <player> <number>
+[Moderators] Set the target player(s)'s field of view to <number> (min 1, max 120)
+
+:uncape <player>
+[Moderators] Removes the target player(s)'s cape
+
+!print <message>
+[Players] Display an unfiltered Hint to yourself for output purposes.
+
+:logs <autoupdate>
+[Moderators] View the command logs for the server
+
+:clearguis <player> <deleteAll(true/false)?>
+[Moderators] Removes admin-made guis (e.g. :m and :hint) for <player>. If <deleteAll> is 'true', all admin-made guis will be deleted (like :cmds and :cmdbox). Otherwise, just the less important ones will be removed.
+
+:damagepart <index(1-100000)> <dmg> <damageCooldown> <damageDuration>
+[Moderators] Makes parts deal <dmg> damage on touch for <damageDuration>. You can specify <damageCooldown> to add a per-player cooldown to the damage (0 is none). Damage script is removed after <damageDuration> (Note: You cannot save Damage Parts.)
+
+:colorcorrection <brightness> <contrast> <saturation> <tintR> <tintG> <tintB>
+[Moderators] Applies the Color Correction effect, which adjusts the color properties of the rendered world, such as saturation, tint, brightness, and contrast, allowing for fine-tuning of the visual mood and tone of the environment.
+
+:bchat <player> <color(red/green/blue/off)>
+[Moderators] Gives the target player(s) a little chat gui, when used will let them chat using dialog bubbles
+
+:clickexe <index(1-100000)> <activationDistance> <cooldown> <channel(1-100)> <command>
+[Moderators] Adds a click trigger into a part that executes commands when someone clicks or taps on it.
+Only one of this component can be active at a time!
+
+:toolexepart <index(1-100000)> <objectText> <actionText> <keyboardKeyCode> <gamepadKeyCode> <holdDuration> <toolName> <cooldown> <channel(1-100)> <command>
+[Moderators] The same as :exepart, except will only activate if the player is holding a tool matching the name <toolName>.
+Does not support inverting, as only one prompt can be active at a time.
+
+:ungroup <index(1-100000)>
+[Moderators] Deletes all models containing parts indexed with <index> and dumps the parts out
+
+:clearteams
+[Moderators] Clear all created teams
+
+:shadows <on/off>
+[Moderators] Determines whether or not objects will create shadows.
+
+:makepart <Index(1-100000)>
+[Moderators] Create a new part with a specified index. Use other commands to configure the part, such as setting the color, material, and more.
+
+:unfplimbs <player>
+[Moderators] Disables the effects of :fplimbs
+
+:undeadlands <player>
+[Moderators] Clips the player and teleports them to you
+
+!tagrefresh
+[Players] Refreshes the tag menu
+
+:timenotify <player> <time> <message>
+[Moderators] Sends <messsage> to <player> as a notification for <time> seconds.
+
+:kick <player> <message?>
+[Admins] Kicks <player> from the server with an optional <message>, if provided.
+
+:repeat <amount> <interval> <command>
+[Admins] Repeats <command (can't be batched)> for <amount (max 50)> of times every <interval> seconds. See :abort for canceling.
+
+:calamitybossbar <player>
+[Moderators] Create a calamity-styled boss bar on everyone's screens, showing one player's health.
+
+:nofog <optional player>
+[Moderators] Removes any fog.
+
+:creeper <player>
+[Moderators] Turn the target player(s) into a creeper
+
+:loadb <name>
+[Moderators] Loads your saved build named <name> into the game.
+
+:untrack <player>
+[Moderators] Stops tracking the target player(s)
+
+:srayintensity <number>
+[Moderators] Change the opacity/intensity of the SunRays. Default is 0.25, max is 1 [SUNRAYS ARE NOT VISIBLE TO MOBILE USERS]
+
+:terrainpart <index(1-100000)> <material>
+[Moderators] Replaces part(s) with Terrain, filling a reigon using the part's position data and then removing the part. You can specify any material to replace it as. Supports normal parts only with the shapes Block, Ball, Cylinder, and Wedge.
+
+:unsize <player>
+[Moderators] Returns <player>'s character to the default size.
+
+:hslist
+[Moderators] Displays the heat sink data for every player.
+
+:shirt <player> <shirtId/shirtName>
+[Moderators] Gives <player>'s character the shirt corresponding to <shirtid>, if a number is provided. If a name (string) is provided, <player> will receive the first shirt found when <shirtname> is searched in the Roblox catalog.
+
+:setshape <index(1-100000)> <partType>
+[Moderators] Sets the Shape/PartType of parts indexed with <index> (NOTE: This command removes the part, and brings it back immediately after! This may cause issues, so we reccomend you set the partshape only once when creating the part.)
+
+:unlock <player>
+[Moderators] Unlocks <player>'s character, thus allowing modifications using btools.
+
+:setvar <name> <value>
+[Moderators] Sets a variable to given value
+
+:r6 <player>
+[Moderators] Changes <player>'s character rigtype to R6, if it isn't already.
+
+:moontexture <decalId>
+[Moderators] Changes the appearance of the Moon in the skybox to any Decal.
+
+:weldmodel <index(1-100000)>
+[Moderators] Welds all parts in models containing parts indexed with <index> to a single part in that model.
+
+:mouseicon <player> <imageid>
+[Moderators] Changes the player's mouse icon (Aliases :setmouseicon,:mouse,:setmouse)
+
+:sfling <player> <optional strength>
+[Moderators] Super fling the target player(s) (default strength: 5,000,000)
+
+:removeHumanoid <player>
+[Moderators] Deletes the core of the <player(s)>'s character, causing them to sink and lose control.
+
+:removetarget <player>
+[Moderators] Removes <player> from your list of targets.
+
+:joinlogs <autoupdate>
+[Moderators] Displays the current join logs for the server
+
+:cleartargets
+[Moderators] Clears your list of targets set with :addtarget.
+
+:fallanim <player> <id>
+[Moderators] Gives <player>'s character the fall animation corresponding to <id>.
+
+:depthoffield <farintensity> <focusdistance> <infocusradius> <nearintensity>
+[Moderators] Applies the Depth of Field effect, which simulates a camera lens by blurring areas of the scene that are not in focus, creating a more cinematic look. This effect can enhance the sense of depth in your environment by emphasizing objects in focus while softly blurring distant or close-up areas.
+
+FarIntensity: Intensity of the far field blur. (def: 0.75)
+FocusDistance: Distance away from the camera where objects are in focus. (def: 0.05)
+InFocusRadius: Controls the distance away from the FocusDistance where no blur is applied. (def: 10)
+NearIntensity: Intensity of the near field blur. (def: 0.75)
+
+:rod <player1> <player2> <length> <thickness> <isVisible?> <BrickColor>
+[Moderators] Connects players using a rigid rod constraint
+
+:fix
+[Moderators] Resets the lighting back to its default settings.
+
+:unparticle <player>
+[Moderators] Removes particle emitters from target
+
+:boxhead <player>
+[Moderators] Removes the mesh from the player's head to make them a box head
+
+:explode <player> <radius>
+[Moderators] Explodes the target player(s)
+
+:dogg <player>
+[Moderators] Turns the target into the one and only D O Double G
+
+:delmesh <index(1-100000)>
+[Moderators] Deletes a mesh inside the part(s) with chosen index
+
+:lockmap
+[Admins] Locks the map and prevents it from being selected or modified. New objects placed into the map will also be locked.
+
+:oddliest <player>
+[Moderators] Turns you into the one and only Oddliest
+
+:talk <player> <message>
+[Moderators] Makes <message> appear as a dialog bubble over <player>'s character. To change the color, use :talkc
+
+!shop
+[Players] Opens the shop menu.
+
+:unloadb <name?>
+[Moderators] Clears any saved builds named <name> that you've loaded into the game, or all your loaded builds if no name is provided. This does NOT delete the actual saved build from your saved slot (:delb does that).
+
+:dopin <player>
+[Moderators] 🐬
+
+:clickteleport <player>
+[Moderators] Gives you a tool that lets you click where you want the target player to stand, hold r to rotate them
+
+:resetanimations <player>
+[Moderators] Resets Roblox animations to their defaults.
+
+:grav <player>
+[Moderators] Makes the target player(s)'s gravity normal
+
+:lockbuilds
+[Admins] Locks all loaded builds to prevent them from being selected
+
+:terraincylinder <centerX> <centerY> <centerZ> <height> <radius> <material> <playerPosAsCenter?>
+[Moderators] Fill a cylinder-shaped reigon in the world with Terrain. (Height and Radius is limited in Public Servers.)
+
+:to <player>
+[Moderators] Teleport you to the target
+
+:errornotify <player> <message>
+[Moderators] Sends <messsage> to <player> as an Adonis error message.
+
+:removecomponent <index(1-100000)> <channel(1-100)>
+[Moderators] Remove component(s) from an Executor Part entirely. Use this if you are changing the Component. If no Channel is specified, all components will be affected.
+
+:insert <name(exact)>
+[Admins] Load a pre-created model from the Model Library into the world. Use :insertlist for a full list.
+
+:gusta <player>
+[Moderators] >w< woowie~
+
+:clonepart <index(1-100000)> <newIndex(optional)>
+[Moderators] Duplicates all parts that are indexed with <index>. If provided, change the part's index to <newIndex>
+
+:runahsl <raw code>
+[Moderators] Runs the given text as raw code for AHSL
+
+:hatpets <player> <number[50 MAX]/destroy>
+[Moderators] Gives the target player(s) hat pets, controled using the !pets command.
+
+!getfullpos
+[Players] Shows the FULL (not rounded, decimals) position of your player character.
+
+:setmaterial <index> <material>
+[Moderators] Applies <material> to all parts indexed with <index>
+Supports custom materials (just like :loadmaterial)
+See !matlist for a list of all applicable materials.
+
+:infect <player>
+[Moderators] Turn the target player(s) into a suit zombie
+
+:shadowsoftness <value>
+[Moderators] Adjusts the softness of shadows, controlling how sharp or blurry they appear.
+
+:ambient <r,g,b>
+[Moderators] Changes the lighting's ambient to a color described by <r>, <b>, <b> - whole numbers ranging from 0 to 255.
+
+:unpunish <player>
+[Moderators] Restores <player>'s character, if they were punished.
+
+:setanimation <player> <action> <animationid>
+[Moderators] Overwrite a default Roblox animation with a custom ID. This is for R6 players only.
+
+:antilag <on/off>
+[Admins] Determines if server-side anti lag is enabled.
+
+:insertscript <index> <scriptName>
+[Moderators] Inserts a script into specified indexed part(s) from :scriptlist
+
+:btools <player>
+[Moderators] Gives <player> building tools.
+
+:talkcolor <player> <blue/green/red> <message>
+[Moderators] Displays <message> as a dialog bubble with a specific color (blue/green/red/white) over <player>'s character.
+
+:unskyboxup
+[Moderators] Removes any applied decal from the top (up) of the skybox.
+
+:glitch <player> <intensity>
+[Moderators] Makes the target player(s)'s character teleport back and forth rapidly, quite trippy, makes bricks appear to move as the player turns their character
+
+!invites <on/off>
+[Players] Disables or enables private server invites.
+
+:dance <player>
+[Moderators] Make the target player(s) dance
+
+!auditlogs
+[Players] Shows all moderation actions done by staff
+
+:disableparticles <index(1-100000)>
+[Moderators] Disables all Particles inside parts indexed with <index> that are enabled; This allows you to make the particle begin emitting after it has been disabled instead of getting rid of it immediately; Applies to Fire, Smoke, Sparkles, ParticleEmitters, Beams, and BillboardGuis.
+
+:sh1a <player>
+[Moderators] Sh1a LaB00f
+
+:time <time>
+[Moderators] Changes the lighting's time to <number>.
+
+:starterremove <player> <toolname>
+[Moderators] Removes the desired tool from the target player(s)'s StarterPack
+
+:fog <start?> <end?>
+[Moderators] Sets the fog start (how many studs from your camera until the fog begins showing) to <start>, if provided, and sets the fog end (how many studs away from your camera until the fog is completely opaque (can't see through) to <end>. If start/end are not provided, both are set to 0 and everything is completely foggy.
+
+:unbossbar
+[Moderators] Removes the boss bar if it exists.
+
+:heal <player>
+[Moderators] Restores <player>'s health to their max health.
+
+:wcolor <r,g,b>
+[Moderators] Adjusts the Color of Terrain water.
+
+:oldlogs <autoupdate>
+[Moderators] View the command logs for previous servers ordered by time
+
+:unlockbuilds
+[Admins] Unlocks all loaded builds to allow them to be selected again
+
+:dog <player>
+[Moderators] Turn the target player(s) into a dog
+
+:applyvelocity <index(1-100000)> <x,y,z> <maxforce> <P> <duration>
+[Moderators] Applies a custom velocity to a part for <duration>. You can set the goal velocity to be any direction, and you can also set the maximum force applied (MaxForce), and how aggressive the force is applied. (P)
+NOTE: This command only applies if the target part is unanchored.
+
+(Default Values)
+MaxForce = 4000
+P = 1250
+
+:smoothambient <r,g,b> <interpolation(seconds)> <easingStyle> <easingDirection>
+[Moderators] Works the same as :ambient, but the ambient will smoothly change using interpolation. (See !tweenhelp for help on easing style and direction.) (NOTE: This command has a maximum interpolation of 15 seconds.)
+
+:smoothccover <number> <interpolation(seconds)> <easingStyle> <easingDirection>
+[Moderators] Works the same as :ccover, but the clouds cover will smoothly change using interpolation. (See !tweenhelp for help on easing style and direction.) (NOTE: This command has a maximum interpolation of 15 seconds.)
+
+:unFlange <channel(1-10)>
+[Moderators] Removes Flange from a song.
+
+:bpgive <product>
+[Moderators] GIVE A SYNTHESIZED PRODUCT.
+
+:unloopheal <player>
+[Moderators] UnLoop Heal
+
+!rules
+[Players] Review the official Admin House rules.
+
+:emote <player> <emoteId/emoteName>
+[Moderators] Gives <player> the emote corresponding to <emoteid>, if a number is provided. If a name (string) is provided, <player> will receive the first emote found when <emotename> is searched in the Roblox catalog.
+
+:ccolor <r,g,b>
+[Moderators] Change Clouds Color
+
+:unloopfling <player>
+[Moderators] UnLoop Fling
+
+:partcount
+[Moderators] Displays a list of the number of existing parts every player has created using btools.
+
+!starcannon
+[Players] Gives the star cannon to those who are worthy
+
+:delwaypoint <name>
+[Moderators] Deletes the waypoint corresponding to <name>, if one exists.
+
+!pets <follow/float/swarm/attack> <player>
+[Players] Makes your hat pets do the specified command (follow/float/swarm/attack)
+
+:cdensity <number>
+[Moderators] Change Density value of Volumetric Clouds
+
+:unEcho <channel(1-10)>
+[Moderators] Removes Echo from a song.
+
+!joinserver <serverCode>
+[Players] Quickly connect to a Private Server (uses servers from !ps)
+
+:unskyboxright
+[Moderators] Removes any applied decal from the right (down) of the skybox.
+
+:addsecureparts
+[Admins] Replaces or Restores SecureParts (without the obby or admin pads)
+
+!isingame <username>
+[Players] Tells you if the player with the name <username> is in-game right now.
+
+:steal <player1> <player2>
+[Moderators] Steals player1's tools and gives them to player2
+
+:tptohouse <player>
+[Moderators] Teleports <player> inside the admin house.
+
+!ahslhelp
+[Players] Shows information on how to use the Admin House Scripting Language and develop mods.
+
+:setmassless <index(1-100000)> <true/false>
+[Moderators] Determines if parts indexed with <index> are not affected by gravity.
+
+:skyboxfront <decalid>
+[Moderators] Changes the front of the skybox to the decal corresponding to <decalid>.
+
+:refresh <player>
+[Moderators] Refreshes <player>'s character.
+
+:slippery <player>
+[Moderators] Makes the target player(s) slide when they walk
+
+:makemeshpart <index(1-100000)> <MeshId> <TextureId>
+[Moderators] Makes a meshpart, works similar to :makepart. Difference from meshparts to normal meshes is that meshparts calculate collision based on the mesh while normal meshes are purely visual. MeshParts also support Materials and have unique sizing.
+WARNING: MeshParts need their collision calculated every time they load. Because of this, it will impact your build's load time!
+
+:clearevents
+[Moderators] Clears all of your events (like PlayerAdded events)
+
+:unhealthbar <player>
+[Moderators] Remove a healthbar from a player.
+
+:unname <player>
+[Moderators] Put the target player(s)'s back to normal
+
+:freaky <r,g,b>
+[Moderators] Makes the lighting spooky. An optional color can be described by <r>, <g>, <b> - whole numbers ranging from 0 to 255.
+
+!usage
+[Players] Gives you basic information on how to run commands.
+
+:stopshakecamera <player>
+[Moderators] Stops shaking the player's screen (Aliases :stopshake,:stopshaking,:stopshakescreen,:unshakecamera,:unshakescreen)
+
+:fixmouseicon <player>
+[Moderators] Restores to default the player's mouse icon (Aliases :fixmouse,:unmouseicon)
+
+:skybox <decalid>
+[Moderators] Changes all sides of the skybox to the decal corresponding to <decalid>. To change specific sides of the skybox, use the other skybox commands.
+
+:defaultlighting
+[Moderators] Restore the game's lighting back to default Admin House when there was no event. This is no different from :fix if there's no ongoing event.
+
+:cleareffects <index>
+[Moderators] Deletes any custom effect emitter in specified index
+
+:aborthc <player?>
+[Moderators] Cancels all hint countdowns for <player>, or all players if none is provided.
+
+:secretsarekepthidden <Passcode>
+[Moderators] secrets are kept hidden.. And nullified. 
+534149260
+
+:tpright <player> <distance>
+[Moderators] Teleports the player right relative to the current position.
+
+:angularvelocity <index> <vector3>
+[Moderators] Changes the AssemblyAngularVelocity of specified indexed part(s)
+
+:exepart <index(1-100000)> <objectText> <actionText> <keyboardKeyCode> <gamepadKeyCode> <holdDuration> <cooldown> <channel(1-100)> <command>
+[Moderators] Adds a prompt into a part that executes commands when someone activates it. All commands will run as yourself (the player who created the part)
+Running commands works differently here, please run !exeparthelp for help with creating executor parts.
+Only one of this component can be active at a time!
+Prompts uses Key Codes to determine what key is pressed on PC and Console/VR to trigger it. Please visit Roblox's documentation on Key Codes for assistance.
+https://create.roblox.com/docs/reference/engine/enums/KeyCode
+
+!showshop
+[Players] Shows/Hides the shop button.
+
+:krdamage <player> <number>
+[Moderators] Deals KARMATIC damage to the target. This works exactly like KR in UNDERTALE.
+This command works with :hpbar, but :bossbar will display the same.
+Note that karmatic damage will automatically :noregen the player by default.
+
+:seizure <player>
+[Moderators] Make the target player(s)'s character spazz out on the floor
+
+:removeRootPart <player>
+[Moderators] Deletes the target <player(s)>'s humanoid root part, which can have wacky effects.
+
+:cleardecals <index>
+[Moderators] Deletes any decals assigned to specified indexed parts
+
+:envdiffusescale <value>
+[Moderators] Adjusts dynamic ambient lighting based on environment and time of day, influencing skybox visibility at night. Balances with :ambient and :oambient.
+
+:spotlight <index> <side> <angle> <range> <brightness> <shadows?> <color(r,g,b)>
+[Moderators] Creates a SpotLight in specified indexed parts
+
+:tpforward <player> <distance>
+[Moderators] Teleports the player forward relative to the current position.
+
+:moveparttoplayer <player> <index(1-100000)> <interpolation(seconds)> <easingStyle> <easingDirection> <hasOffset?> <offsetX> <offsetY> <offsetZ>
+[Moderators] Moves part(s) to the center of a certain player. Useful if you want parts to follow players, etc. You can also specify to offset from the target player.
+NOTE: One player only.
+To move without interpolation, set interpolation to 0.
+
+:lockviewcam <camera> <rotPosition(x,y,z)>
+[Moderators] Sets your camera position to the saved camera corresponding to <name> and locks movement of the camera. You can set an X, Y, or Z for rotation.
+
+:resetterrain <number>
+[Moderators] Resets the properties of Terrain. (Does not clear terrain)
+
+:setmessage <message/off>
+[Moderators] Displays <message> as a permanent hint until turned off (use "off" in place of <message> to turn off the banner).
+
+!getpos
+[Players] Shows the current (rounded) position of your player character.
+
+:smoothvolume <number> <interpolation(seconds)> <easingStyle> <easingDirection> <channel(1-10)>
+[Moderators] Smoothly change the volume of the currently playing song(s) to a target value via interpolation. (See !tweenhelp for help on easing style and direction.) (NOTE: This command has a maximum interpolation of 15 seconds.)
+
+:disabledropping <player>
+[Moderators] Makes all tools in the player's inventory undroppable. This won't apply to new tools added.
+
+:smoothglobalwind <x,y,z> <interpolation(seconds)> <easingStyle> <easingDirection>
+[Moderators] Works the same as :globalwind, but the wind will smoothly change using interpolation. (See !tweenhelp for help on easing style and direction.) (NOTE: This command has a maximum interpolation of 15 seconds.)
+
+:weldtocharacter <player> <index> <bodyPart(optional)>
+[Moderators] Welds the specified indexed part(s) to your character
+
+:fly <player> <speed?>
+[Moderators] Gives <player> the ability to fly with an optional speed (16 by default).
+
+:forceunequip <player>
+[Moderators] Forces the target player(s) to unequip held tools.
+
+:hole <player>
+[Moderators] Sends the target player(s) down a hole
+
+:clearlights <index>
+[Moderators] Deletes any lights assigned to specified indexed parts
+
+:fixmusic <channel(1-10)>
+[Moderators] Remove all filters from a song and resets pitch/volume to default values.
+
+:stopmusic <channel(1-10)>
+[Moderators] Stop the currently playing song. Can also be used to stop a specific song channel.
+
+!logic
+[Players] Shows help, information, and tips with the Logic system.
+
+:localmovepart <index> <direction> <studs> <interpolation> <easingStyle> <easingDirection>
+[Moderators] Changes the AssemblyAngularVelocity of specified indexed part(s)
+
+:droptool <player> <toolName>
+[Moderators] Forces player(s) to drop <toolName> if found. Also forces players to unequip tools.
+
+:dizzy <player> <speed>
+[Admins] Causes <player>'s camera to spin at a specified <speed (default is 50 if none is provided)>.
+
+:envspecularscale <value>
+[Moderators] Adjusts specular light from the environment. If set above 0, reflective parts will reflect the surroundings instead of just the skybox, enhancing realism, especially for metals.
+
+:renametool <player> <toolName> <newName>
+[Moderators] Rename a tool to <newName>.
+
+:pants <player> <pantsId/pantsName>
+[Moderators] Gives <player>'s character the pants corresponding to <pantsid>, if a number is provided. If a name (string) is provided, <player> will receive the first pants found when <pantsname> is searched in the Roblox catalog.
+
+:mat <player> <material>
+[Moderators] Make the target the material you choose
+
+:toolicon <player> <toolName> <iconId(decal/image)>
+[Moderators] Change the icon of a tool to <iconId>.
+
+:toggleexetool <player> <toolName> <on/off>
+[Moderators] Turn on/off the component in an executor tool.
+
+:atmosphere <density> <glare> <haze> <offset> <colorR> <colorG> <colorB> <decayR> <decayG> <decayB>
+[Moderators] Applies the Atmosphere effect, which simulates realistic sunlight scattering and enhances the environment's appearance based on density and air particle properties.
+Note: While active, default fog won't render.
+
+Visit the Roblox documentation website on Atmosphere for tips on customizing Atmosphere.
+
+:removeheldtool <player>
+[Moderators] Removes the tool that <player> is currently holding.
+
+:animation <player> <id> <looped(true/false)?> <speed(optional)> <weight(optional)> <fadetime(optional)>
+[Moderators] Plays the animation/emote corresponding to <id> on <player>.
+An optional looped argument (true/false) determines if the animation should keep playing once its finished.
+The speed argument determines what speed the animation will play at
+The weight is how much the animation effects the character, and the fade-time is how long it takes for an animation's weight to reach the target weight once the animation starts playing.
+You can adjust the speed or weight of animations after they've started playing by using :animspeed and :animweight respectively.
+Only animations matching your character type (R6/R15) will play.
+
+:setmesh <index(1-100000)> <meshtype> <scalex> <scaley> <scalez> <offsetx> <offsety> <offsetz> <textureid> <meshid>
+[Moderators] Sets or adds a mesh to the part(s) with chosen index
+
+:shiney <player>
+[Moderators] Make the target player(s)'s character shiney
+
+:droptools <player>
+[Moderators] Forces the target player(s) to drop all of their tools.
+
+:unstun <player>
+[Moderators] UnStuns the target player(s)
+
+!rejoin
+[Players] Makes you rejoin the current server. Use !newserver to join a different server.
+
+:makegroup <index(1-100000)>
+[Moderators] Groups all parts under <index> into a Model.
+NOTE: The model will go into the root.
+
+:unDistortion <channel(1-10)>
+[Moderators] Removes Distortion from a song.
+
+:nograv <player>
+[Moderators] NoGrav the target player(s)
+
+:if <variable1> <operator> <variable2> <CommandToRun/CommandToRunElse>
+[Moderators] Runs a command or another based on a condition. Example :if player:random == var:MyNumberOneEnemy :kill var:MyNumberOneEnemy/:fly me
+Tip: Use '<>' to batch commands. Example for a batch: :kill all<>:m Get owned! This is similar to the system that exeparts use, but different to allow compatibility.
+
+:sceleratis <player>
+[Moderators] Turns you into me <3
+
+:speed <player> <number>
+[Moderators] Set the target player(s)'s WalkSpeed to <number>
+
+:unskybox
+[Moderators] Removes any applied decals from all sides of the skybox.
+
+:team <player> <team>
+[Moderators] Set the target player(s)'s team to <team>; Players on the same team can't hurt eachother with gears.
+
+:unEqualizer <channel(1-10)>
+[Moderators] Removes Equalizer from a song.
+
+:unChorus <channel(1-10)>
+[Moderators] Removes Chorus from a song.
+
+:hcpm <player> <time>
+[Moderators] Displays a countdown of <time> seconds as a hint for <player>. Use :aborthc <player> to cancel all hint countdowns for <player>.
+
+:charaudio <player> <audioId> <isLooped?> <pitch> <volume> <playOnRemove?> <index(1-100)> <rollOffMin> <rollOffMax>
+[Moderators] Lets you place an audio in the target's character
+
+:r15 <player>
+[Moderators] Changes <player>'s character rigtype to R15, if it isn't already.
+
+:rocket <player>
+[Moderators] Send the target player(s) to the moon!
+
+!example
+[Players] Displays the command prefix as a hint with the cmds command.
+
+:respawn <player>
+[Moderators] Respawns the target player(s)
+
+:h <message>
+[Moderators] Displays <message> as a hint (top of the screen) for all players.
+
+:waypoints
+[Moderators] Displays your saved waypoints. Hover over them to view their coordinates.
+
+:stopc <name?>
+[Moderators] Stops running any commands you ran using :runc <name>, or all commands you ran with :runc if no name is provided.
+
+:exacttp <player> <location(player/waypoint/coordinates)>
+[Moderators] Works the same as :tp, but the player won't move upwards if there is an obstruction. Allows for more precise teleporting.
+Only effective if you teleport to a waypoint. Won't change for teleporting to a player.
+
+:smoothspeed <player> <number> <interpolation> <EasingStyle> <EasingDirection>
+[Moderators] Set the target player(s)'s WalkSpeed to <number> smoothly using interpolation.
+
+:break <player> <optional num>
+[Moderators] Break the target player(s)
+
+:displayname <player> <name/hide>
+[Moderators] Name the target player(s) <name> or say hide to hide their character name
+
+:clip <player>
+[Moderators] Un-NoClips the target player(s)
+
+:tpleft <player> <distance>
+[Moderators] Teleports the player left relative to the current position.
+
+:larm <player> <id>
+[Moderators] Gives <player>'s character the left arm corresponding to <id>.
+
+:removetools <player>
+[Moderators] Remove the target player(s)'s tools
+
+:setstat <player> <stat> <value>
+[Moderators] Change the target player(s)'s leader stat <stat> value to <value>
+Note that <value>'s type much match the stat's type.
+
+:makestat <player> <stat> <type(string/number/int/bool)> <value>
+[Moderators] Add a statistic to <player> which displays in the leaderboard and can be changed with :setstat.
+Use the 'type' parameter to determine the type of stat.
+
+:swagify <player>
+[Moderators] Swag the target player(s) up
+
+:shrek <player>
+[Moderators] Shrekify the target player(s)
+
+:unflatten <player>
+[Moderators] Reverts any flatten commands on <player>'s character.
+
+:kill <player>
+[Moderators] Kills the target player(s)
+
+:unexetool <player> <toolName>
+[Moderators] Removes the component from an executor tool.
+
+:clickwalk <player>
+[Moderators] Gives you a tool that lets you click where you want the target player to walk, hold r to rotate them
+
+:spookylighting <phase(1-3)>
+[Moderators] Change the lighting to one of the presets from the 3 phases of the 2024 Halloween Event!
+
+:removelimbs <player>
+[Moderators] Remove the target player(s)'s arms and legs
+
+:reverb <decayTime> <density> <diffusion> <dryLevel> <wetLevel> <priority> <channel(1-10)>
+[Moderators] Applies the Reverb filter to a song.
+Reverberates audio, simulating the effect of bouncing off walls in a room.
+
+decayTime(def: 1.5) | Sets how long it takes for reverberating echoes to fade out completely.
+density(def: 1) | Controls how many reflections are generated.
+diffusion(def: 1) | Controls how smooth and reflective the simulated surfaces are.
+dryLevel(def: -6) | The output volume of the original sound.
+wetLevel(def: 0) | The output volume of the echoed effect.
+priority(def: 0) | Determines the order the effect will be applied in relation to other effects.
+
+:pitchshift <octave> <priority> <channel(1-10)>
+[Moderators] Applies the Pitch Shift filter to a song.
+Adjusts the pitch of a sound without changing it's playback speed.
+
+octave(def: 1.25) | The percentage to shift the original pitch.
+priority(def: 0) | Determines the order the effect will be applied in relation to other effects.
+
+:trip <player> <angle>
+[Moderators] Rotates the target player(s) by 180 degrees or the angle you server
+
+:allowreset <player> <true/false>
+[Moderators] Determines if the target player(s) are able to reset their character (if the reset button is grayed out) This will reset when the player respawns.
+
+:ghostify <player>
+[Moderators] Turn the target player(s) into a ghost
+
+:tremolo <depth> <duty> <frequency> <priority> <channel(1-10)>
+[Moderators] Applies the Tremolo filter to a song.
+Creates a trembling effect on a sound by varying the volume of the sound up and down.
+
+depth(def: 1) | Controls how much the volume will raise and lower.
+duty(def: 0.5) | Controls how long during one volume oscillation the effect will be active.
+frequency(def: 5) | Sets how often the effect will oscillate the volume.
+priority(def: 0) | Determines the order the effect will be applied in relation to other effects.
+
+:breakdance <player>
+[Moderators] Makes <player> breakdance.
+
+:bloom <intensity> <size> <threshold>
+[Moderators] Applies the Bloom effect, which simulates the camera viewing a very bright light, creating a glowing or halo effect around bright areas and enhancing the visual intensity of light sources.
+
+Intensity: Determines the additive blending intensity. (def: 1)
+Size: Determines the radius of the bloom in pixels. (def: 24)
+Threshold: Determines how bright a color must be before it blooms.
+
+:timeshakecamera <player> <duration> <magnitude> <roughness> <fadeInDuration> <fadeOutDuration>
+[Moderators] Shakes the player's screen for specified duration (Aliases :timeshakescreen)
+
+:colorshiftbottom <r,g,b>
+[Moderators] Adjusts the hue of the light reflected from surfaces opposite those facing the sun or moon.
+
+:delcam <name>
+[Moderators] Deletes the saved camera named <name>, if one exists.
+
+:assetlibrary
+[Moderators] Opens a list of models/builds you can insert made by Trusted users!
+
+:chatlogs <autoupdate>
+[Moderators] Displays the current chat logs for the server
+
+:startergive <player> <toolname>
+[Moderators] Places the desired tool into the target player(s)'s StarterPack
+
+:cleartextures <index>
+[Moderators] Deletes any textures assigned to specified indexed parts
+
+:tpbackward <player> <distance>
+[Moderators] Teleports the player backward relative to the current position.
+
+:jpower <player> <number>
+[Moderators] Set the target player(s)'s JumpPower to <number>
+
+:stickify <player>
+[Moderators] Turns the target player(s) into a stick figure
+
+:screenimage <player> <decalid> <transparency> <index(1-30)> <layer(def:10|max:50)> <tintR> <tintG> <tintB>
+[Moderators] Places an image on the desired player's screen. Can be removed with :unimage
+NOTE: ScreenImages remove on every spawn.
+
+:music <id> <noloop(true/false)> <pitch> <volume> <channel(1-10)>
+[Moderators] Plays a song
+
+:disco <on/off?>
+[Moderators] Repeatedly changes the lighting ambient/outdoorambient/fogcolor to random colors to create a disco effect. By default, <on/off> is on. If 'off' is provided, the disco stops.
+
+:tshirt <player> <tshirtId/tshirtName>
+[Moderators] Gives <player>'s character the t-shirt corresponding to <tshirtid>, if a number is provided. If a name (string) is provided, <player> will receive the first t-shirt found when <tshirtname> is searched in the Roblox catalog.
+
+:visible <player>
+[Moderators] Makes the target player(s) visible
+
+:light <player> <color>
+[Moderators] Makes a PointLight on the target player(s) with the color specified
+
+:ff <player>
+[Moderators] Gives <player> a forcefield.
+
+get <socket>
+[Players] nil
+
+:sticky <player>
+[Moderators] Sticky
+
+:resize <player> <mult>
+[Moderators] Resizes <player>'s character to <number (max 50)>.
+
+:targets
+[Moderators] Lists all set target players. You can remove a target with :removetarget and clear all with :clrtargets
+
+:removeTorso <player> <onlyHide?>
+[Moderators] Deletes or hides the target <player(s)>'s torso. Supports R15.
+
+:starcount <number>
+[Moderators] Change the amount of stars in the skybox at night (max 5000, min 0)
+
+:unseizure <player>
+[Moderators] Removes the effects of the seizure command
+
+:kaddah <player>
+[Moderators] Turns you into Lord Kaddah 🙏
+
+:m <message>
+[Moderators] Displays <message> (full-screen) for all players.
+
+:colorshifttop <r,g,b>
+[Moderators] Adjusts the hue of the light reflected from surfaces facing the sun or moon.
+
+:movepart <index(1-100000)> <postype(exact/relative)> <x,y,z> <interpolation(seconds)> <easingStyle> <easingDirection>
+[Moderators] Preforms a move operation on all part(s) indexed with <index> | You can choose if the X,Y, and Z arguments will be exact coordinates, or move relative to the part's position. You can set Interpolation to move the part smoothly, and set the Easing Style. (See !tweenhelp for help on easing style and direction.)
+
+:torso <player> <id>
+[Moderators] Gives <player>'s character the torso corresponding to <id>.
+
+:package <player> <packageId/packageName>
+[Moderators] Gives <player> the character package/bundle corresponding to <packageid>, if a number is provided. If a name (string) is provided, <player> will receive the first package/bundle found when <packagename> is searched in the Roblox catalog. Packages include body parts and animations.
+
+:brightness <number>
+[Moderators] Changes the lighting's brightness to <number>.
+
+:freefall <player> <height>
+[Moderators] Teleport the target player(s) up by <height> studs
+
+:clrmap
+[Admins] Hide the map, useful for builders if the map gets in the way of a build.
+
+:color <player> <color>
+[Moderators] Make the target the color you choose
+
+:audioclear <value>
+[Moderators] Clear audios hiding inside SoundService
+
+!isadmin <player>
+[Players] Tells you if the player has admin or not and if they are a Perm Admin.
+
+:makevehicleseat <maxspeed> <torque> <turnspeed> <enableHUD?>
+[Moderators] Makes a new VehicleSeat with configurable properties
+
+!inviteps <username>
+[Players] Invites a player to the Private Server you are currently in, doesn't work on public servers and VIP servers.
+
+:effectpart <index> <imageid> <enabled?> <size> <speed(min,max)> <lifetime(min,max)> <rate> <color> <transparency> <orientation(e.g.: FacingCamera)> <emissiondirection(e.g.: Top or Front or Left)> <rotation(min,max)> <LockedToPart?(true/false)> <lightinfluence> <lightemission> <shape(e.g.: Box or Cylinder or Disc)> <acceleration(vector3:5,5,5)> <squash> <timescale> <spreadangle(x,y)> <rotspeed(min,max)> <drag> <zoffset>
+[Moderators] Adds a custom particle emitter to the indexed parts. Full Command:  :effectpart <index> <imageid> <size> <speed(min,max)> <lifetime(min,max)> <rate> <transparency> <orientation(e.g.: FacingCamera)> <emissiondirection(e.g.: Top or Front or Left)> <rotation(min,max)> <LockedToPart?(true/false)> <lightinfluence> <shape(e.g.: Box or Cylinder or Disc)> <acceleration(min,max)> <squash> <timescale> <spreadangle(min,max)>
+
+:resizescreenimage <Player> <Index(1-100000)> <x> <y> <Interpolation(seconds)> <Easing Style> <Easing Direction>
+[Moderators] Smoothly resizes the image.
+
+:derpy <player>
+[Moderators] Turns you into the bucket man
+
+:sparkles <player> <r,g,b>
+[Moderators] Gives <player> sparkles with an optional color described by <r>, <g>, <b> - whole numbers ranging from 0 to 255.
+
+:floatingimage <index> <imageid> <size(scaleX,offsetX,scaleY,offsetY)> <maxdistance> <lightinfluence> <studsoffset(Vector3)> <studsoffsetworldspace(Vector3)>
+[Moderators] Creates a Floating Image in specified indexed part(s)
+
+:wavesize <number>
+[Moderators] Sets the maximum height of the Terrain water waves in studs.
+
+:unafk <player>
+[Moderators] Reverts the effects of :afk on <player>.
+
+:swapteams <player1> <player2>
+[Moderators] Reverses the teams of <player1> and <player2> if applicable.
+
+:itransparency <player> <transparency> <interpolation> <EasingStyle> <EasingDirection> <index(default: all)>
+[Moderators] Adjust the transparency of screen images. Supports interpolation.
+
+:k1tty <player>
+[Moderators] 2 cute 4 u
+
+:noobify <player>
+[Moderators] Make the target player(s) look like a noob
+
+:icolor <player> <r,g,b> <interpolation> <EasingStyle> <EasingDirection> <index(default: all)>
+[Moderators] Adjust the tint of screen images. Supports interpolation.
+
+:equalizer <highGain> <midGain> <lowGain> <priority> <channel(1-10)>
+[Moderators] Applies the Equalizer filter to a song.
+Controls the volume of incoming audio across three frequency ranges.
+
+highGain(def: 0) | The output volume of frequencies greater than 4000 Hz.
+midGain(def: -10) | The output volume of frequencies between 400 and 4000 Hz.
+lowGain(def: -20) | The output volume of frequencies lower than 400 Hz.
+priority(def: 0) | Determines the order the effect will be applied in relation to other effects.
+
+:loopheal <player>
+[Moderators] Loop heals the target player(s)
+
+:lightning <player>
+[Moderators] Zeus strikes down the target player(s)
+
+!privateservers
+[Players] Opens the in-game private server menu.
+Your server list is like a Minecraft server list, it has a list of servers you've saved, not a public server list.
+Server Code is the identifier of the server, Display Name can be anything and doesn't matter.
+
+:disablelights <index(1-100000)>
+[Moderators] Disables all Lights inside parts indexed with <index> that are disabled; This allows you to quickly turn off any lights that are on.
+
+!quote
+[Players] Shows you a random quote
+
+:sn <message>
+[Moderators] Displays <message> similar to :n for all players, except instead of your name, "SYSTEM MESSAGE" appears.
+
+:removeteam <name>
+[Moderators] Remove the specified team
+
+!clean
+[Players] Removes hats/accessories, tools, and other objects from the map that aren't being used.
+
+:tn <time> <message>
+[Moderators] Displays <message> as a small message (centered on the screen) for <time> seconds for all players.
+
+:wreflectance <number>
+[Moderators] Adjusts how much Terrain water will reflect.
+
+!keybinds
+[Players] Opens the keybind manager (keybinds save).
+
+:nyan <player>
+[Moderators] Poptart kitty
+
+:smoothccolor <r,g,b> <interpolation(seconds)> <easingStyle> <easingDirection>
+[Moderators] Works the same as :ccolor, but the clouds color will smoothly change using interpolation. (See !tweenhelp for help on easing style and direction.) (NOTE: This command has a maximum interpolation of 15 seconds.)
+
+:healthbar <player> <lv> <HealthColor(r,g,b)> <BackgroundColor(r,g,b)> <HideHealth?>
+[Moderators] Gives the target player a healthbar styled like UNDERTALE, showing their name, LV (can be chosen), and current health.
+
+:smoothfog <start?> <end?> <interpolation(seconds)> <easingStyle> <easingDirection>
+[Moderators] Works the same as :fog, but the fog will smoothly change using interpolation. (See !tweenhelp for help on easing style and direction.) (NOTE: This command has a maximum interpolation of 15 seconds.)
+
+:fixhouse
+[Moderators] Forces the regeneration of the admin house and other locked parts.
+
+:indexmodel <index1> <index2> <includeTargetPart?>
+[Moderators] Applies <index2> to all parts in the model containing parts with <index1>. By default, the <index1> part will not be changed, however, you can specify <index1> to be set to <index2> as well.
+
+:unimage <player> <index(default: all)>
+[Moderators] Removes ScreenImages from the target players. Specify an index to remove specific images.
+
+!materiallist
+[Players] Shows you all vanilla and custom materials; all can be spawned with :loadmaterial
+
+:spawntool <tool> <waypointName>
+[Moderators] Insert a dropped Custom Tool at a waypoint's position.
+
+:tnpm <time> <player> <message>
+[Moderators] Displays <message> as a small message (centered on the screen) for <time> seconds for <player>.
+
+:resizepart <index(1-100000)> <postype(exact/relative)> <x,y,z> <interpolation(seconds)> <easingStyle> <easingDirection>
+[Moderators] Preforms a resize operation on all part(s) indexed with <index> | You can choose if the X, Y, and Z arguments will be exact scale, or resize relative to the part's current size. You can set Interpolation to scale the part smoothly, and set the Easing Style. (See !tweenhelp for help on easing style and direction.)
+
+:setsurface <index> <side> <type> <surfaceinput (NoInput/Constant/Sin)(opt).> <ParamA (opt.)> <ParamB (opt.)>
+[Moderators] Sets the surface of the specified indexed parts (Example: changing top surface to studs)
+ This also allows you to create working Motors (with SurfaceInput)
+
+:rotatepart <index(1-100000)> <postype(exact/relative)> <X> <Y> <Z> <interpolation(seconds)> <easingStyle> <easingDirection>
+[Moderators] Preforms a rotation operation on all part(s) indexed with <index> | You can choose if the X, Y, and Z arguments will be exact orientation, or resize relative to the part's current orientation. You can set Interpolation to rotate the part smoothly, and set the Easing Style. (See !tweenhelp for help on easing style and direction.)
+
+:unsmoke <player>
+[Moderators] Removes any smoke from <player>'s character.
+
+:delc <name>
+[Moderators] Deletes the saved command named <name>.
+
+:settransparency <index(1-100000)> <value> <interpolation(seconds)> <easingStyle> <easingDirection>
+[Moderators] Applies <value> transparency to parts indexed with <index>
+Supports interpolation
+
+:animspeed <player> <speed>
+[Moderators] Adjust the speed of a playing Animation on the target player(s).
+
+:uncharaudio <player> <index(1-100)>
+[Moderators] Removes audio placed into character via :charaudio command; can specify index.
+
+:unfloatingimage <index>
+[Moderators] Deletes all Floating Images in specified indexed part(s)
+
+:togglecomponent <index(1-100000)> <on/off> <channel(1-100)>
+[Moderators] Turn on/off an Executor Part Component. This also toggles the visibility of Clickers and Prompts. If no Channel is specified, all components will be affected.
+
+:loadc <name>
+[Moderators] Creates a new command box and loads (but does not run) the saved command(s) named <name>.
+
+:waituntil <variable1> <operator> <variable2>
+[Moderators] Works similar to the If command, but instead waits until the condition is met to continue the script
+
+:explodeat <index(1-100000)> <radius> <pressure> <jointDestroyPercent> <explosionType(noCraters/Craters)> <effectVisible?>
+[Moderators] Explodes at the position of the target part(s)
+
+:enablelights <index(1-100000)>
+[Moderators] Enables all Lights inside parts indexed with <index> that are disabled; This allows you to quickly turn on any lights that are off.
+
+:cmds
+[Players] Shows you a list of all commands.
+
+:oldflatten <player> <optional num>
+[Moderators] Old Flatten. Went lazy on this one.
+
+:gamechangelog
+[Players] Shows you the game's changelog.
+
+:control <player>
+[Moderators] Lets you take control of the target player
+
+:spring <player1> <player2> <coils> <radius> <thickness> <damping> <freelength> <maxforce> <stiffness> <isVisible?> <BrickColor>
+[Moderators] Connects players using a bouncy spring constraint
+
+:unsparkles <player>
+[Moderators] Removes any sparkles from <player>'s character.
+
+:skyboxright <decalid>
+[Moderators] Changes the right of the skybox to the decal corresponding to <decalid>.
+
+!exeparthelp
+[Players] Shows help, information, and tips with the Executor Part system.
+
+:smallhead <player> <num>
+[Moderators] Makes <player>'s head smaller.
+
+:shuffle <songID1,songID2,songID3,etc>
+[Moderators] Play a list of songs automatically; Stop with :shuffle off
+
+:makevenomshank <r,g,b>
+[Moderators] Gives you a Venomshank gear that can have a custom poison color.
+
+:wtransparency <number>
+[Moderators] Adjusts how transparent Terrain water is.
+
+:wavespeed <number>
+[Moderators] Sets how many times the Terrain water waves will move up and down per minute.
+
+:slock <on/off>
+[Admins] Enables/Disables the server lock. If no <on/off> setting is provided, "on" will be chosen. When a server is locked, players are kicked if they try joining.
+
+!beta
+[Players] Teleports you to Admin House! Testing where beta versions of upcoming updates are hosted.
+This is only avaliable if the test place is open or you are a tester. Public Tests will be announced in-game, on the group, or on the Comms Server.
+
+:notify <player> <message>
+[Moderators] Sends <messsage> to <player> as a notification.
+
+:colorgrading <preset(default/retro)>
+[Moderators] Applies the Color Grading effect, which adjusts how color values are displayed on-screen, affecting the overall mood and appearance.
+You can change this to make the lighting imitate the pre-2019 lighting appearance.
+
+Default: Sets the tone mapper to use the post‑2019 Roblox appearance which provides vivid colors and high contrasts.
+
+Retro: Sets the tone mapper to imitate the pre‑2019 Roblox appearance. Colors look less saturated and there's less contrast between them.
+
+:goldify <player>
+[Moderators] Make the target player(s) look like gold
+
+:bot <plr> <num> <walk> <attack> <friendly> <health> <speed> <damage>
+[Moderators] AI bots made for training; ':bot scel 5 true true'
+
+:npm <player> <message>
+[Moderators] Displays <message> as a small message (centered on the screen) for <player>.
+
+:srayspread <number>
+[Moderators] Change how wide the SunRays will spread out. Default is 0.05, max is 1 [SUNRAYS ARE NOT VISIBLE TO MOBILE USERS]
+
+:linearvelocity <index> <vector3>
+[Moderators] Changes the AssemblyLinearVelocity of specified indexed part(s). Example :linearvelocity 1 0,30,0
+
+:sit <player>
+[Moderators] Forces the target player(s) to sit
+
+:fling <player> <optional strength>
+[Moderators] Fling the target player(s) with optional strength (default force: 5)
+
+:wait <time>
+[Moderators] Waits <time> seconds before executing the next command.
+
+:localmusic <Player> <id> <noloop(true/false)> <pitch> <volume> <channel(1-10)>
+[Moderators] Plays music only for the player specified.
+
+:settexture <index> <imageid> <side> <transparency> <color(r,g,b)> <layer> <studsPerTileV> <studsPerTileU> <offsetStudsV> <offsetStudsU>
+[Moderators] Adds a texture to specified indexed part(s)
+
+:movemodel <index(1-100000)> <postype(exact/relative)> <x,y,z> <usePlayerPos?>
+[Moderators] Moves all models containing parts indexed with <index> to a position. The entire model will be moved, preserving the orientation and size of containing parts. You can also move models relative to their current position and move models to your current position.
+
+:echo <delay> <feedback> <drylevel> <wetlevel> <priority> <channel(1-10)>
+[Moderators] Applies the Echo filter to a song.
+Adds delayed repitions of a sound with diminising volume.
+
+delay(def: 1) | The amount of time between echoes.
+feedback(def: 0.5) | The echo decay every time the echo plays
+dryLevel(def: 0) | The output volume of the original sound.
+wetLevel(def: 0) | The output volume of the echoed effect.
+priority(def: 0) | Determines the order the effect will be applied in relation to other effects.
+
+:makespawnlocation <ForcefieldDuration> <IsTeamSpawn?> <ChangeTeamOnTouch?> <TeamName>
+[Moderators] Makes a new SpawnLocation with configurable properties. Also allows you to make team spawnlocations. (Note: Player-made Spawns will only work on Admins. NonAdmins will only spawn at the house.) (Note 2: Teams are primarily referenced by their TeamColor. A SpawnLocation uses TeamColor, so it will change the Team that has the same TeamColor.
+
+:setpcolor <index(1-100000)> <r,g,b> <interpolation(seconds)> <easingStyle> <easingDirection>
+[Moderators] Change the color ofpart(s)
+Supports interpolation
+
+:jail <player>
+[Moderators] Jails the target player(s), removing their tools until they are un-jailed
+
+!client
+[Players] Opens the client settings panel so that you can adjust your settings (settings save).
